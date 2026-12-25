@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Local Databases & Logs
+*.db
+*.sqlite3
+*.log
+logs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+# Added for safe public GitHub backup
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+credentials*.json
+service-account*.json
+node_modules/
+.next/
+dist/
+build/
+.vercel/
+.turbo/
+__pycache__/
+*.pyc
+.venv/
+venv/
+vendor/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+{
+  "name": "PAAKGHAR (পাকঘৰ) — RestaurantOS",
+  "short_name": "PAAKGHAR",
+  "description": "The Complete Restaurant Operating System by Jajabor AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4EBDD",
+  "theme_color": "#123D32",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+

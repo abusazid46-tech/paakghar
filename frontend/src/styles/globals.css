@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "./design-tokens.css";
+
+body {
+  background-color: var(--pg-cream);
+  color: var(--pg-charcoal);
+  font-family: "Inter", "Noto Sans Bengali", "Kohinoor Bangla", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}

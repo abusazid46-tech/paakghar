@@ -1,0 +1,35 @@
+:root {
+  /* Brand Palette */
+  --pg-green: #123D32;
+  --pg-deep-green: #0B2B24;
+  --pg-cream: #F4EBDD;
+  --pg-gold: #C18A50;
+  --pg-charcoal: #202923;
+  --pg-white: #FFFFFF;
+  --pg-success: #23865B;
+  --pg-danger: #C74646;
+  --pg-muted: #738078;
+
+  /* Radii & Shadows */
+  --pg-radius-sm: 0.5rem;
+  --pg-radius-md: 0.75rem;
+  --pg-radius-lg: 1rem;
+  --pg-shadow-sm: 0 1px 2px rgba(18, 61, 50, 0.06);
+  --pg-shadow-md: 0 4px 14px rgba(18, 61, 50, 0.08);
+  --pg-shadow-lg: 0 12px 32px rgba(11, 43, 36, 0.16);
+}
+
+/* Accessible focus indicator */
+*:focus-visible {
+  outline: 2px solid #C18A50;
+  outline-offset: 2px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
